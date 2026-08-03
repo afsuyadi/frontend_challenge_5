@@ -1,31 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet"/>
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <title>Frontend Mentor | Meet landing page</title>
+  <style>
+    .text-preset-1 {
+      font-size:40px;
+      line-height:110%;
+      letter-spacing: 0px;
+      font-family: "Red Hat Display", sans-serif;
+      font-weight:900;
+    }
+    .text-preset-4 {
+      font-size:16px;
+      line-height:150%;
+      letter-spacing: 0px;
+      font-family: "Red Hat Display", sans-serif;
+      font-weight:500;
+      color: hsl(240,10%,57%);
+    }
+    .text-preset-5 {
+      font-size:16px;
+      line-height:150%;
+      letter-spacing: 0px;
+      font-family: "Red Hat Display";
+      font-weight:900;
+    }
+  </style>
 </head>
-<body>
-  Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
 
-  Download v1.3
-  What is it?
+<body class="flex flex-col text-center items-center justify-center overflow-x-hidden">
+  <header class="pt-12 px-20">
+    <img src="./assets/logo.svg" alt="Logo" />
+  </header>
+  <section class="flex flex-col p-8 pt-16 gap-12">
+    <div name="people-photos" class="flex flex-row justify-center gap-4">
+      <img src="./assets/desktop/image-hero-left.png" src="Left photos" class="h-[160px]"/>
+      <img src="./assets/desktop/image-hero-right.png" src="Right Photos" class="h-[160px]"/>
+    </div>
+    <div name="content-1" class="flex flex-col gap-6">
+      <div name="title" class="text-preset-1">
+        <h1>
+Group Chat for Everyone
+        </h1>
+      </div>
 
-  01
-  Built for modern use
+      <div name="desc" class="text-preset-4">
+        Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
+      </div>
 
-  Smarter meetings, all in one place
+      <div name="buttons-1" class="flex flex-col gap-4">
+        <button class="text-preset-5 bg-[hsl(192,37%,48%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
+        Download v1.3
+      </button>
 
-  Send messages, share files, show your screen, and record your meetings — all in one 
-  workspace. Control who can join with invite-only team access, data encryption, and data export.
+      <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
+        What is it?
+      </button>
+      </div>
+      
+    </div>
 
-  02
-  Experience more together
-  Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
+  </section>
 
-  Download v1.3
+  <section class="flex flex-col p-8 pb-16">
+    <div name="page-1">
+      01
+    </div>
+
+    <div name="section-1-title">
+      Built for modern use
+    </div>
+
+    <div name="title-1">
+      Smarter meetings, all in one place
+    </div>
+
+    <div name="desc-1">
+      Send messages, share files, show your screen, and record your meetings — all in one
+      workspace. Control who can join with invite-only team access, data encryption, and data export.
+
+    </div>
+  </section>
+
+  <footer class="flex flex-col h-[482px]">
+    <div name="page-2">
+      02
+    </div>
+
+    <div name="section-2-title">
+      Experience more together
+    </div>
+
+    <div name="desc-2">
+      Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
+
+    </div>
+
+    <button>
+      Download v1.3
+    </button>
+  </footer>
+
 </body>
+
 </html>
