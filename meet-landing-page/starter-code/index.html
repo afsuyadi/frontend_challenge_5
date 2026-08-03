@@ -31,6 +31,14 @@
       font-family: "Red Hat Display";
       font-weight:900;
     }
+    .slate-300 {
+      background-color: hsl(240, 18%, 85%);
+      font-weight: 300;
+    }
+    .slate-600 {
+      color: hsl(240, 10%, 57%);
+      font-weight: 600;
+    }
   </style>
 </head>
 
@@ -46,7 +54,7 @@
     <div name="content-1" class="flex flex-col gap-6">
       <div name="title" class="text-preset-1">
         <h1>
-Group Chat for Everyone
+        Group Chat for Everyone
         </h1>
       </div>
 
@@ -62,15 +70,18 @@ Group Chat for Everyone
       <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
         What is it?
       </button>
-      </div>
-      
+      </div>      
     </div>
-
   </section>
 
   <section class="flex flex-col p-8 pb-16">
-    <div name="page-1">
-      01
+    <div name="page-1" class="flex flex-col items-center justify-center">
+      <div name="line-1" class="w-[1px] h-[80px] slate-300">
+      </div>
+      <div name="no-1" class="border-[hsl(240,18%,85%)] border flex rounded-full justify-center items-center w-[56px] h-[56px]">
+        <span class="slate-600">01</span>
+      </div>
+      
     </div>
 
     <div name="section-1-title">
