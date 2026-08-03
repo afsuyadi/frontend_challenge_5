@@ -17,8 +17,13 @@
     font-weight:900;
   }
   @media (min-width: 768px) {
-  .text-preset-4 {
+  .text-preset-1 {
     font-size: 48px;
+  }
+}
+  @media (min-width: 1440px) {
+  .text-preset-1 {
+    font-size: 64px;
   }
 }
   .text-preset-2 {
@@ -28,6 +33,11 @@
     font-family: "Red Hat Display", sans-serif;
     font-weight:900;
   }
+  @media (min-width: 1440px) {
+  .text-preset-2 {
+    font-size: 40px;
+  }
+}
   .text-preset-4 {
     font-size:16px;
     line-height:150%;
@@ -38,6 +48,11 @@
   @media (min-width: 768px) {
   .text-preset-4 {
     font-size: 16px;
+  }
+}
+@media (min-width: 1440px) {
+  .text-preset-4 {
+    font-size: 18px;
   }
 }
   .text-preset-3 {
@@ -54,6 +69,11 @@
     font-family: "Red Hat Display";
     font-weight:900;
   }
+  @media (min-width: 1440px) {
+  .text-preset-5 {
+    font-size: 16px;
+  }
+}
   .cyan-300 {
     color: hsl(192, 90%, 77%);
   }
@@ -82,12 +102,12 @@
 <header class="pt-12 px-20">
   <img src="./assets/logo.svg" alt="Logo" />
 </header>
-<section class="flex flex-col p-8 pt-16 gap-12">
+<section class="flex flex-col p-8 pt-16 gap-12 lg:hidden">
   <div name="people-photos" class="flex flex-row justify-center gap-4 md:gap-8">
     <img src="./assets/desktop/image-hero-left.png" src="Left photos" class="h-[160px] md:h-[303px] w-full"/>
     <img src="./assets/desktop/image-hero-right.png" src="Right Photos" class="h-[160px] md:h-[303px] w-full"/>
   </div>
-  <div name="content-1" class="flex flex-col gap-6 md:pt-18 md:mx-auto md:pb-none md:px-[116px]">
+  <div name="content-1" class="flex flex-col gap-6 md:pt-18 md:mx-auto md:pb-none md:px-[116px] lg:justify-center lg:items-center">
     <div name="title" class="text-preset-1">
       <h1 class="slate-900">
       Group Chat for Everyone
@@ -110,8 +130,35 @@
   </div>
 </section>
 
-<section class="flex flex-col p-8 pb-16 gap-16 md:px-11">
-  <div name="page-1" class="flex flex-col items-center justify-center">
+<section class="hidden lg:flex flex-row p-8 gap-[95px] py-16 px-40 items-center justify-center">
+    <img src="./assets/desktop/image-hero-left.png" src="Left photos" class="h-[303px] w-full"/>
+    
+    <div name="content-1" class="flex flex-col gap-8 justify-center items-center">
+      <div name="title" class="text-preset-1">
+        <h1 class="slate-900">
+        Group Chat for Everyone
+        </h1>
+      </div>
+
+      <div name="desc" class="text-preset-4 text-[hsl(240,10%,57%)]">
+        Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
+      </div>
+
+      <div name="buttons-1" class="flex flex-col gap-4 md:flex-row md:gap-[17px] md:justify-center">
+        <button class="text-preset-5 bg-[hsl(192,37%,48%)] text-white rounded-full px-10 py-4 mx-auto md:mx-0">
+        Download <span class="cyan-300">v1.3</span>
+        </button>
+
+        <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white rounded-full px-10 py-4 mx-auto md:mx-0">
+          What is it?
+        </button>
+      </div>      
+    </div>
+    <img src="./assets/desktop/image-hero-right.png" src="Right Photos" class="h-[160px] md:h-[303px] w-full"/>  
+</section>
+
+<section class="flex flex-col p-8 pb-16 gap-16 md:px-11 lg:px-20 lg:pt-14 lg:pb-18 lg:mx-auto">
+    <div name="page-1" class="flex flex-col items-center justify-center">
     <div name="line-1" class="w-[1px] h-[80px] slate-300">
     </div>
     <div name="no-1" class="border-[hsl(240,18%,85%)] border flex rounded-full justify-center items-center w-[56px] h-[56px]">
@@ -119,14 +166,14 @@
     </div>      
   </div>
 
-  <div name="image-1" class="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+  <div name="image-1" class="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6 mx-20">
     <img src="./assets/desktop/image-woman-in-videocall.jpg" alt="Woman Videocall" class="rounded-lg w-full"/>
     <img src="./assets/desktop/image-women-videochatting.jpg" alt="Woman Videochatting" class="rounded-lg w-full"/>
     <img src="./assets/desktop/image-men-in-meeting.jpg" alt="Man In Meeting" class="rounded-lg w-full"/>
     <img src="./assets/desktop/image-man-texting.jpg" alt="Man Texting" class="rounded-lg w-full"/>
   </div>
 
-  <div name="content-section-1" class="flex flex-col gap-8 md:w-[504px] md:mx-auto">
+  <div name="content-section-1" class="flex flex-col gap-8 w-[544px] mx-auto">
     <div name="titles-1" class="flex flex-col gap-4">
         <div name="section-1-title" class="text-preset-3 cyan-600 uppercase">
         Built for modern use
@@ -143,7 +190,6 @@
 
   </div>
   </div>
-  
 </section>
 
 <footer>
@@ -155,15 +201,15 @@
     </div>      
   </div>
 
-  <div name="content-sect-2" class="flex flex-col -mt-7 gap-6 py-16 md:py-16 px-8 md:px-33 bg-[linear-gradient(hsla(192,37%,48%,0.9),hsla(192,37%,48%,0.9)),url('./assets/mobile/image-footer.jpg')] md:bg-[linear-gradient(hsla(192,37%,48%,0.9),hsla(192,37%,48%,0.9)),url('./assets/tablet/image-footer.jpg')] bg-cover bg-no-repeat bg-center h-full md:w-full md:py-8 md:px-33">
-      <div name="section-2-title">
+  <div name="content-sect-2" class="flex flex-col lg:flex-row -mt-7 gap-6 py-16 md:py-16 px-8 md:px-33 bg-[linear-gradient(hsla(192,37%,48%,0.9),hsla(192,37%,48%,0.9)),url('./assets/mobile/image-footer.jpg')] md:bg-[linear-gradient(hsla(192,37%,48%,0.9),hsla(192,37%,48%,0.9)),url('./assets/tablet/image-footer.jpg')] bg-cover bg-no-repeat bg-center h-full md:w-full lg:w-full md:py-8 md:px-33">
+      <div name="section-2-title" class="lg:text-left">
         <span class="text-preset-2 text-white">
           Experience more together
         </span>
         
       </div>
 
-      <div name="desc-2">
+      <div name="desc-2" class="lg:text-left">
         <span class="text-preset-4 text-white">
           Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
         </span>
