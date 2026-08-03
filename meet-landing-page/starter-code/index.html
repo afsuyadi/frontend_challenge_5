@@ -29,7 +29,6 @@
     letter-spacing: 0px;
     font-family: "Red Hat Display", sans-serif;
     font-weight:500;
-    color: hsl(240,10%,57%);
   }
   .text-preset-3 {
     font-size:12px;
@@ -45,8 +44,14 @@
     font-family: "Red Hat Display";
     font-weight:900;
   }
+  .cyan-300 {
+    color: hsl(192, 90%, 77%);
+  }
   .cyan-600 {
     color: hsl(192, 37%, 48%);
+  }
+  .purple-600 {
+    color: hsl(268, 100%, 86%);
   }
   .slate-300 {
     background-color: hsl(240, 18%, 85%);
@@ -75,18 +80,18 @@
       </h1>
     </div>
 
-    <div name="desc" class="text-preset-4">
+    <div name="desc" class="text-preset-4 text-[hsl(240,10%,57%)]">
       Meet makes it easy to connect with others face-to-face virtually and collaborate across any device.
     </div>
 
     <div name="buttons-1" class="flex flex-col gap-4">
       <button class="text-preset-5 bg-[hsl(192,37%,48%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
-      Download v1.3
-    </button>
+      Download <span class="cyan-300">v1.3</span>
+      </button>
 
-    <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
-      What is it?
-    </button>
+      <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
+        What is it?
+      </button>
     </div>      
   </div>
 </section>
@@ -118,7 +123,7 @@
       </div>
     </div>     
 
-  <div name="desc-1" class="text-preset-4">
+  <div name="desc-1" class="text-preset-4 text-[hsl(240,10%,57%)]">
     Send messages, share files, show your screen, and record your meetings — all in one
     workspace. Control who can join with invite-only team access, data encryption, and data export.
 
@@ -127,35 +132,34 @@
   
 </section>
 
-<footer class="flex flex-col">
+<footer>
   <div name="page-2" class="flex flex-col items-center justify-center">
     <div name="line-2" class="w-[1px] h-[80px] slate-300">
     </div>
-    <div name="no-2" class="border-[hsl(240,18%,85%)] border flex rounded-full justify-center items-center w-[56px] h-[56px]">
+    <div name="no-2" class="bg-white border-[hsl(240,18%,85%)] border flex rounded-full justify-center items-center w-[56px] h-[56px]">
       <span class="slate-600">02</span>
     </div>      
   </div>
 
   <!-- <img name="bg-sect-2" class="gap-6 pb-16 px-8 bg-[url('./assets/mobile/image-footer.jpg')] overlay"/> -->
 
-  <div name="content-sect-2" class="gap-6 py-16 px-8 bg-[linear-gradient(hsla(192,37%,48%,0.6),hsla(192,37%,48%,0.6)),url('./assets/mobile/image-footer.jpg')] bg-cover">
-    <div name="section-2-title">
-        <span class="text-preset-2">
+  <div name="content-sect-2" class="flex flex-col -mt-7 gap-6 py-16 px-8 bg-[linear-gradient(hsla(192,37%,48%,0.9),hsla(192,37%,48%,0.9)),url('./assets/mobile/image-footer.jpg')] bg-cover h-full">
+      <div name="section-2-title">
+        <span class="text-preset-2 text-white">
           Experience more together
         </span>
         
       </div>
 
       <div name="desc-2">
-        <span class="text-preset-4">
+        <span class="text-preset-4 text-white">
           Stay connected with reliable HD meetings and unlimited one-on-one and group video sessions.
-
         </span>
         
       </div>
 
       <button class="text-preset-5 bg-[hsl(268,34%,53%)] text-white p-5 rounded-full px-10 py-4 mx-auto">
-      Download v1.3
+      Download <span class="purple-600">v1.3</span>
     </button>
   </div>
   
